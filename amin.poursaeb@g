@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امین پورصائب | Amin Poursaeb — تئاتر، موسیقی و طراحی پوستر</title>
+  <meta name="description" content="پرتفولیوی رسمی امین پورصائب (Amin Poursaeb): بازیگر تئاتر، آهنگساز، خواننده، ترانه‌سرا، طراح موسیقی، طراحی صدا و طراح پوستر. کارنامه ۶ پروژه نمایشی و ۲ قطعه صوتی." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amin Poursaeb | امین پورصائب — تئاتر، موسیقی و طراحی پوستر" />
+  <meta property="og:description" content="پرتفولیوی مستقل و رسمی امین پورصائب در حوزه‌های بازیگری تئاتر، آهنگسازی، خوانندگی، ترانه‌سرایی، طراحی صدا و پوستر." />
+
+  <!-- Structured Data for Google Search (Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Amin Poursaeb",
+    "alternateName": "امین پورصائب",
+    "jobTitle": [
+      "Stage Actor",
+      "Composer",
+      "Vocalist",
+      "Lyricist",
+      "Music Designer",
+      "Sound Designer",
+      "Poster Designer"
+    ],
+    "sameAs": [
+      "https://www.tiwall.com/aminpoursaeb",
+      "https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8",
+      "https://www.instagram.com/aminpoursaeb"
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600&family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0a0b0e;
+      --surface: #12141a;
+      --surface-hover: #181b23;
+      --text: #f2efe9;
+      --muted: #9ca1ae;
+      --line: rgba(242, 239, 233, 0.12);
+      --accent: #d4a857;
+      --accent-soft: rgba(212, 168, 87, 0.12);
+      --font-fa: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+      --font-en: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-display: 'Cinzel', Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 50% 0%, rgba(212, 168, 87, 0.06) 0%, transparent 55%);
+      color: var(--text);
+      font-family: var(--font-fa);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[lang="en"] body {
+      font-family: var(--font-en);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(10, 11, 14, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      font-family: var(--font-display);
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .lang-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--line);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 84px 0 64px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(212, 168, 87, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    html[lang="en"] h1 {
+      font-family: var(--font-display);
+      letter-spacing: 1px;
+    }
+
+    .roles {
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-bottom: 22px;
+      font-weight: 500;
+    }
+
+    .bio {
+      color: var(--muted);
+      max-width: 68ch;
+      font-size: 1.02rem;
+      margin-bottom: 32px;
+    }
+
+    .social-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      border-color: rgba(212, 168, 87, 0.45);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Stats Strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding: 36px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stat-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .stat-num {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+      transition: border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(212, 168, 87, 0.35);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .poster-frame {
+      aspect-ratio: 3 / 4;
+      border: 1px dashed rgba(242, 239, 233, 0.22);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.015);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Footer */
+    footer {
+      padding: 48px 0 64px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hidden { display: none; }
+
+    @media (max-width: 680px) {
+      .nav-links a { display: none; }
+      .stats { grid-template-columns: 1fr; }
+      .hero { padding: 56px 0 44px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand"><span>AMIN POURSAEB</span> | امین پورصائب</a>
+      <nav class="nav-links">
+        <a href="#theater" data-fa="تئاتر" data-en="Theater">تئاتر</a>
+        <a href="#music" data-fa="موسیقی و صدا" data-en="Music & Sound">موسیقی و صدا</a>
+        <a href="#posters" data-fa="پوستر و تصویر" data-en="Posters">پوستر و تصویر</a>
+        <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ================= PERSIAN VERSION ================= -->
+    <div id="content-fa">
+      <section class="hero">
+        <span class="eyebrow">پرتفولیوی رسمی و مستقل</span>
+        <h1>امین پورصائب</h1>
+        <div class="roles">بازیگر تئاتر • آهنگساز • خواننده • ترانه‌سرا • طراح موسیقی • طراحی صدا • طراح پوستر</div>
+        <p class="bio">
+          امین پورصائب هنرمند مستقل در حوزه تئاتر، موسیقی و تصویر است. فعالیت‌های او بر پیوند روایت نمایشی با بافت صوتی، ترانه و گرافیک متمرکز است؛ از حضور روی صحنه در نقش‌های متفاوت تا آهنگسازی، خوانندگی، طراحی صدا و طراحی پوستر برای آثار نمایشی و موسیقایی.
+        </p>
+        <div class="social-bar">
+          <a class="btn btn-primary" href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener">صفحه رسمی در تیوال</a>
+          <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">آثار صوتی در SoundCloud</a>
+          <a class="btn" href="https://www.instagram.com/aminpoursaeb" target="_blank" rel="noopener">آرشیو اینستاگرام</a>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-num">۶</div>
+          <div class="stat-label">پروژه نمایشی در نقش‌های مختلف</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">۲</div>
+          <div class="stat-label">قطعه موسیقی منتشرشده در SoundCloud</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">۱۳</div>
+          <div class="stat-label">پست مستند و مرتبط با فعالیت‌های هنری</div>
+        </div>
+      </div>
+
+      <section id="theater">
+        <div class="section-head">
+          <h2>کارنامه تئاتر (۶ پروژه نمایشی)</h2>
+          <span class="section-sub">مرجع سوابق: <a href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener" style="color:var(--accent)">Tiwall</a></span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag">پروژه ۰۱ • [سال اجرا]</span>
+            <h3>[عنوان نمایش اول]</h3>
+            <p>نقش: [بازیگر / طراح موسیقی / طراح صدا / طراح پوستر] — [توضیح کوتاه یا سالن اجرا]</p>
+          </article>
+          <article class="card">
+            <span class="tag">پروژه ۰۲ • [سال اجرا]</span>
+            <h3>[عنوان نمایش دوم]</h3>
+            <p>نقش: [نقش شما در این اثر] — [توضیح کوتاه]</p>
+          </article>
+          <article class="card">
+            <span class="tag">پروژه ۰۳ • [سال اجرا]</span>
+            <h3>[عنوان نمایش سوم]</h3>
+            <p>نقش: [نقش شما در این اثر] — [توضیح کوتاه]</p>
+          </article>
+          <article class="card">
+            <span class="tag">پروژه ۰۴ • [سال اجرا]</span>
+            <h3>[عنوان نمایش چهارم]</h3>
+            <p>نقش: [نقش شما در این اثر] — [توضیح کوتاه]</p>
+          </article>
+          <article class="card">
+            <span class="tag">پروژه ۰۵ • [سال اجرا]</span>
+            <h3>[عنوان نمایش پنجم]</h3>
+            <p>نقش: [نقش شما در این اثر] — [توضیح کوتاه]</p>
+          </article>
+          <article class="card">
+            <span class="tag">پروژه ۰۶ • [سال اجرا]</span>
+            <h3>[عنوان نمایش ششم]</h3>
+            <p>نقش: [نقش شما در این اثر] — [توضیح کوتاه]</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="music">
+        <div class="section-head">
+          <h2>موسیقی، آواز و طراحی صدا</h2>
+          <span class="section-sub">۲ قطعه منتشرشده در SoundCloud</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag">قطعه ۰۱ • SoundCloud</span>
+            <h3>[عنوان قطعه اول]</h3>
+            <p style="margin-bottom:14px;">نقش: [آهنگساز، خواننده، ترانه‌سرا، طراح صدا]</p>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">شنیدن در SoundCloud</a>
+          </article>
+          <article class="card">
+            <span class="tag">قطعه ۰۲ • SoundCloud</span>
+            <h3>[عنوان قطعه دوم]</h3>
+            <p style="margin-bottom:14px;">نقش: [آهنگساز، خواننده، ترانه‌سرا، طراح صدا]</p>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">شنیدن در SoundCloud</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="posters">
+        <div class="section-head">
+          <h2>طراحی پوستر و هویت بصری</h2>
+          <span class="section-sub">برگرفته از آرشیو ۱۳ پست مرتبط در اینستاگرام</span>
+        </div>
+        <div class="grid-3">
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[پوستر منتخب ۰۱]</strong>
+            <span>[نام اثر و سال طراحی — فایل تصویر را در مخزن آپلود و جایگزین کنید]</span>
+          </div>
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[پوستر منتخب ۰۲]</strong>
+            <span>[نام اثر و سال طراحی]</span>
+          </div>
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[پوستر منتخب ۰۳]</strong>
+            <span>[نام اثر و سال طراحی]</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="border-bottom:none;">
+        <div class="section-head">
+          <h2>ارتباط و همکاری</h2>
+          <span class="section-sub">برای کارگردانان، تهیه‌کنندگان، آهنگسازان و رسانه‌های هنری</span>
+        </div>
+        <div class="card">
+          <p style="margin-bottom:18px; color:var(--text);">
+            برای دعوت به همکاری در پروژه‌های نمایشی، آهنگسازی، طراحی صدا، طراحی پوستر یا گفت‌وگوهای رسانه‌ای می‌توانید از طریق کانال‌های رسمی زیر در ارتباط باشید:
+          </p>
+          <div class="social-bar">
+            <a class="btn btn-primary" href="https://www.instagram.com/aminpoursaeb" target="_blank" rel="noopener">پیام مستقیم در اینستاگرام</a>
+            <a class="btn" href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener">تیوال</a>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">SoundCloud</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= ENGLISH VERSION ================= -->
+    <div id="content-en" class="hidden">
+      <section class="hero">
+        <span class="eyebrow">Official Independent Portfolio</span>
+        <h1>Amin Poursaeb</h1>
+        <div class="roles">Stage Actor • Composer • Vocalist • Lyricist • Music Designer • Sound Designer • Poster Designer</div>
+        <p class="bio">
+          Amin Poursaeb is a multidisciplinary independent artist working across theater, music, and visual design. His practice bridges dramatic storytelling with sonic texture, songwriting, and poster aesthetics—spanning stage performance, composition, sound design, and cover/poster art.
+        </p>
+        <div class="social-bar">
+          <a class="btn btn-primary" href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener">Tiwall Profile</a>
+          <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">SoundCloud Releases</a>
+          <a class="btn" href="https://www.instagram.com/aminpoursaeb" target="_blank" rel="noopener">Instagram Archive</a>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Theatrical productions across diverse roles</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Original tracks released on SoundCloud</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">13</div>
+          <div class="stat-label">Curated Instagram posts documenting works</div>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-head">
+          <h2>Theater Credits (6 Productions)</h2>
+          <span class="section-sub">Verified credits: <a href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener" style="color:var(--accent)">Tiwall</a></span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag">Production 01 • [Year]</span>
+            <h3>[Play Title 01]</h3>
+            <p>Role: [Actor / Music Designer / Sound Designer / Poster Designer] — [Venue or brief note]</p>
+          </article>
+          <article class="card">
+            <span class="tag">Production 02 • [Year]</span>
+            <h3>[Play Title 02]</h3>
+            <p>Role: [Verified role] — [Brief note]</p>
+          </article>
+          <article class="card">
+            <span class="tag">Production 03 • [Year]</span>
+            <h3>[Play Title 03]</h3>
+            <p>Role: [Verified role] — [Brief note]</p>
+          </article>
+          <article class="card">
+            <span class="tag">Production 04 • [Year]</span>
+            <h3>[Play Title 04]</h3>
+            <p>Role: [Verified role] — [Brief note]</p>
+          </article>
+          <article class="card">
+            <span class="tag">Production 05 • [Year]</span>
+            <h3>[Play Title 05]</h3>
+            <p>Role: [Verified role] — [Brief note]</p>
+          </article>
+          <article class="card">
+            <span class="tag">Production 06 • [Year]</span>
+            <h3>[Play Title 06]</h3>
+            <p>Role: [Verified role] — [Brief note]</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>Music, Vocals &amp; Sound Design</h2>
+          <span class="section-sub">2 tracks released on SoundCloud</span>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag">Track 01 • SoundCloud</span>
+            <h3>[Track Title 01]</h3>
+            <p style="margin-bottom:14px;">Credits: [Composer, Vocalist, Lyricist, Sound Designer]</p>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">Listen on SoundCloud</a>
+          </article>
+          <article class="card">
+            <span class="tag">Track 02 • SoundCloud</span>
+            <h3>[Track Title 02]</h3>
+            <p style="margin-bottom:14px;">Credits: [Composer, Vocalist, Lyricist, Sound Designer]</p>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">Listen on SoundCloud</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>Poster &amp; Visual Design</h2>
+          <span class="section-sub">Selected works from 13 Instagram archive posts</span>
+        </div>
+        <div class="grid-3">
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[Selected Poster 01]</strong>
+            <span>[Production / Track Title &amp; Year — Replace with uploaded poster image]</span>
+          </div>
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[Selected Poster 02]</strong>
+            <span>[Production / Track Title &amp; Year]</span>
+          </div>
+          <div class="poster-frame">
+            <strong style="color:var(--text); margin-bottom:6px;">[Selected Poster 03]</strong>
+            <span>[Production / Track Title &amp; Year]</span>
+          </div>
+        </div>
+      </section>
+
+      <section style="border-bottom:none;">
+        <div class="section-head">
+          <h2>Contact &amp; Inquiries</h2>
+          <span class="section-sub">For directors, producers, composers, and arts media</span>
+        </div>
+        <div class="card">
+          <p style="margin-bottom:18px; color:var(--text);">
+            For theater collaborations, composition, sound design, poster commissions, or press inquiries, connect through the official channels below:
+          </p>
+          <div class="social-bar">
+            <a class="btn btn-primary" href="https://www.instagram.com/aminpoursaeb" target="_blank" rel="noopener">Direct on Instagram</a>
+            <a class="btn" href="https://www.tiwall.com/aminpoursaeb" target="_blank" rel="noopener">Tiwall</a>
+            <a class="btn" href="https://on.soundcloud.com/KW1hLMdm4b7pWiSFN8" target="_blank" rel="noopener">SoundCloud</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="container">
+    <div>Amin Poursaeb | امین پورصائب — Official Portfolio</div>
+    <div>Tiwall • SoundCloud • Instagram</div>
+  </footer>
+
+  <script>
+    const langToggle = document.getElementById('langToggle');
+    const contentFa = document.getElementById('content-fa');
+    const contentEn = document.getElementById('content-en');
+    const navAnchors = document.querySelectorAll('.nav-links a[data-fa]');
+
+    langToggle.addEventListener('click', () => {
+      const switchToEn = contentEn.classList.contains('hidden');
+      document.documentElement.lang = switchToEn ? 'en' : 'fa';
+      document.documentElement.dir = switchToEn ? 'ltr' : 'rtl';
+
+      contentFa.classList.toggle('hidden', switchToEn);
+      contentEn.classList.toggle('hidden', !switchToEn);
+      langToggle.textContent = switchToEn ? 'فارسی' : 'English';
+
+      navAnchors.forEach((link) => {
+        link.textContent = switchToEn ? link.dataset.en : link.dataset.fa;
+      });
+    });
+  </script>
+
+</body>
+</html>
